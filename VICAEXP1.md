@@ -46,4 +46,4 @@ To perform basic arithmetic operations (Addition, Subtraction, Multiplication, D
 
 The LabVIEW VI was successfully created. Basic arithmetic operations were performed on two numeric inputs and the results were displayed using numeric indicators on the Front Panel.
 
-](https://github.com/login?return_to=%2Fmichaelpriya21%2FVIRTUAL-INSTRUMENTATION-FOR-CLINICAL-APPLICATIONS)
+]
